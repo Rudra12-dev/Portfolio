@@ -83,6 +83,7 @@ export function HeroScene3D() {
     const isSoftwareGl = detectSoftwareGl();
 
     let renderer: THREE.WebGLRenderer;
+    let envTarget: THREE.WebGLRenderTarget | null = null;
     try {
       renderer = new THREE.WebGLRenderer({
         antialias: !isSoftwareGl,
@@ -121,11 +122,15 @@ export function HeroScene3D() {
     camera.position.set(isDesktop ? -1.45 : 0, 1.35, isDesktop ? 7.6 : 8.8);
     camera.lookAt(isDesktop ? -0.9 : 0, 0.15, 0);
 
-    // Studio environment reflections (RoomEnvironment)
-    const pmremGenerator = new THREE.PMREMGenerator(renderer);
-    const envTarget = pmremGenerator.fromScene(new RoomEnvironment(), 0.04);
-    scene.environment = envTarget.texture;
-    pmremGenerator.dispose();
+    // Studio environment reflections (RoomEnvironment) — guarded for mobile GPUs
+    try {
+      const pmremGenerator = new THREE.PMREMGenerator(renderer);
+      envTarget = pmremGenerator.fromScene(new RoomEnvironment(), 0.04);
+      scene.environment = envTarget.texture;
+      pmremGenerator.dispose();
+    } catch {
+      envTarget = null;
+    }
 
     // Warm/cool architectural 3-point lighting rig
     const hemiLight = new THREE.HemisphereLight(0xaab8cf, 0x161412, 0.72);
@@ -563,7 +568,7 @@ export function HeroScene3D() {
       geometries.forEach((g) => g.dispose());
       materials.forEach((m) => m.dispose());
       textures.forEach((t) => t.dispose());
-      envTarget.dispose();
+      envTarget?.dispose();
       renderer.dispose();
       if (renderer.domElement.parentNode === container) {
         container.removeChild(renderer.domElement);

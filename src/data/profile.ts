@@ -1,3 +1,11 @@
+import certGoogleCloudGenaiImg from '../assets/images/cert_google_cloud_genai.jpg';
+import certHackfest2026Img from '../assets/images/cert_hackfest_2026.jpg';
+import certSih2026Img from '../assets/images/cert_sih_2026.jpg';
+import editorialWorkspaceImg from '../assets/images/editorial_workspace_1796999109204.jpg';
+import projectKisanMandiImg from '../assets/images/project_kisan_mandi_1796999107068.jpg';
+import projectKisanSmartArrivalImg from '../assets/images/project_kisan_smart_arrival_1796999107558.jpg';
+import projectLandscapeImg from '../assets/images/project_landscape_1796999107182.jpg';
+
 export interface SkillItem {
   name: string;
   category: 'Languages' | 'Frontend' | 'Backend' | 'Databases' | 'Tools' | 'Interests';
@@ -72,7 +80,7 @@ export const PROFILE = {
     'Through hands-on projects such as Kisan Mandi for the Smart India Hackathon and live web deployments across Vercel and GitHub Pages, I approach engineering with clarity: understand the underlying domain problem first, structure clean data and component interfaces, and ship working software rather than abstract concepts.',
     'As I progress through my engineering degree, my focus is expanding deeper into scalable software architecture, full-stack web engineering, and applied Artificial Intelligence—always guided by craftsmanship and real-world impact.',
   ],
-  workspaceImage: '/src/assets/images/editorial_workspace_1796999109204.jpg',
+  workspaceImage: editorialWorkspaceImg,
   workspaceImageAlt:
     'Minimalist dark architectural engineering workspace with matte black laptop and hardcover notebook under natural angled window shadows',
   profileMetrics: [
@@ -186,7 +194,7 @@ export const PROJECTS: ProjectItem[] = [
     ],
     liveUrl: 'https://kisan-mandi-tau.vercel.app/',
     githubUrl: 'https://github.com/rudr007a',
-    image: '/src/assets/images/project_kisan_mandi_1796999107068.jpg',
+    image: projectKisanMandiImg,
     imageAlt:
       'Editorial still-life of harvested wheat stalks alongside a brushed brass balance weight on dark honed basalt stone representing Kisan Mandi',
     deploymentHost: 'Vercel',
@@ -212,7 +220,7 @@ export const PROJECTS: ProjectItem[] = [
     ],
     liveUrl: 'https://kisan-smart-arrival.vercel.app/',
     githubUrl: 'https://github.com/rudr007a',
-    image: '/src/assets/images/project_kisan_smart_arrival_1796999107558.jpg',
+    image: projectKisanSmartArrivalImg,
     imageAlt:
       'Architectural twilight view of a minimalist agricultural logistics pavilion and structured concrete lanes in soft golden mist',
     deploymentHost: 'Vercel',
@@ -238,7 +246,7 @@ export const PROJECTS: ProjectItem[] = [
     ],
     liveUrl: 'https://rudr007a.github.io/landscape1/',
     githubUrl: 'https://github.com/rudr007a',
-    image: '/src/assets/images/project_landscape_1796999107182.jpg',
+    image: projectLandscapeImg,
     imageAlt:
       'Fine-art twilight alpine landscape reflected across dark mirror-calm water representing the Landscape frontend showcase',
     deploymentHost: 'GitHub Pages',
@@ -309,7 +317,7 @@ export const ACHIEVEMENTS: AchievementItem[] = [
       'Recognized among the shortlisted participants of Smart India Internal Hackathon 2026 for innovative problem-solving on farmer procurement workflows.',
     details:
       'Awarded Certificate of Recognition as a member of Team FIELDNERVE_S9N6 for innovative approach, collaborative spirit, and dedication to solving real-world agricultural procurement challenges through Kisan Mandi.',
-    certificateImage: '/src/assets/images/cert_sih_2026.jpg',
+    certificateImage: certSih2026Img,
     certificateAlt:
       'Certificate of Recognition awarded to Rudra Pratap as a shortlisted participant of Smart India Internal Hackathon 2026 with Team FIELDNERVE_S9N6',
     referenceUrl: 'https://lnkd.in/p/gJA-UEDs',
@@ -327,7 +335,7 @@ export const ACHIEVEMENTS: AchievementItem[] = [
       'Completed online certification powered by Google Cloud covering Generative AI Studio fundamentals and applied AI workflows.',
     details:
       'Successfully completed the Introduction to Generative AI Studio course powered by Google Cloud on Simplilearn SkillUp, strengthening practical understanding of Generative AI and cloud-backed application development.',
-    certificateImage: '/src/assets/images/cert_google_cloud_genai.jpg',
+    certificateImage: certGoogleCloudGenaiImg,
     certificateAlt:
       'Declaration of Completion awarded to Rudra Pratap for Introduction to Generative AI Studio powered by Google Cloud on Simplilearn SkillUp',
     referenceUrl: 'https://lnkd.in/p/gXuZ3nWN',
@@ -345,7 +353,7 @@ export const ACHIEVEMENTS: AchievementItem[] = [
       'Participated in Hackfest 2026, collaborating on rapid software engineering and product innovation with developer communities.',
     details:
       'Awarded Certificate of Participation for dedication, creativity, collaboration, and technical contribution during Hackfest 2026, organized by OSEN, Craftora, and Google Developer Group with support from Render and ElevenLabs.',
-    certificateImage: '/src/assets/images/cert_hackfest_2026.jpg',
+    certificateImage: certHackfest2026Img,
     certificateAlt:
       'Certificate of Participation awarded to Rudra Pratap for Hackfest 2026 organized by OSEN, Craftora, and Google Developer Group',
     referenceUrl: 'https://lnkd.in/p/gETd9ZRA',
